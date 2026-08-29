@@ -1,3 +1,11 @@
+## Research fork
+
+Series-aware molecular evaluation with connected similarity groups and cross-split leakage checks. [Read the extension guide](deepchem/splits/SERIES_SPLITS.md) for the method, runnable examples and limitations.
+
+This is a downstream fork of [deepchem/deepchem](https://github.com/deepchem/deepchem) based on [revision 455d07f3](https://github.com/deepchem/deepchem/commit/455d07f3e17e880a4d980b5b0365e4a02b417e14). The extension was developed with AI assistance. The upstream project retains its authorship and license. Changes here have not been reviewed or endorsed by upstream maintainers.
+
+---
+
 ﻿# DeepChem
 
 [![Anaconda-Server Badge](https://anaconda.org/conda-forge/deepchem/badges/version.svg)](https://anaconda.org/conda-forge/deepchem)
