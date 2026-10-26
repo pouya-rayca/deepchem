@@ -1,4 +1,10 @@
-## Research fork
+# Connected chemical series in DeepChem
+
+**Research fork** · [Reproduce the analysis](RESEARCH.md)
+
+## How much does a molecular split change when the similarity threshold moves?
+
+In a ten-record example, lowering the similarity threshold from 0.45 to 0.30 increases the largest indivisible group from two to five records while the partition sizes stay at 6, 2 and 2.
 
 Series-aware molecular evaluation with connected similarity groups and cross-split leakage checks. [Read the extension guide](deepchem/splits/SERIES_SPLITS.md) for the method, runnable examples and limitations.
 
