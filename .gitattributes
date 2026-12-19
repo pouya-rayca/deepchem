@@ -1,0 +1,3 @@
+# Normalize only the source files added by this fork.
+/deepchem/splits/series.py text eol=lf
+/deepchem/splits/tests/test_connected_series.py text eol=lf
